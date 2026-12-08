@@ -1,0 +1,202 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap');
+
+:root {
+  --background: #09090d;
+  --card: #18171e;
+  --burgundy: #a12e4c;
+  --pink: #d45b79;
+  --white: #ffffff;
+  --gray: #aaa5ae;
+  --border: #39313a;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--white);
+  font-family: 'Manrope', sans-serif;
+}
+
+header {
+  padding: 28px 35px;
+  background: #131117;
+  border-bottom: 1px solid var(--border);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 27px;
+  letter-spacing: 4px;
+}
+
+header p {
+  color: var(--pink);
+  font-size: 11px;
+  letter-spacing: 3px;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 16px 25px;
+  background: #111015;
+  border-bottom: 1px solid var(--border);
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  padding: 10px 13px;
+  border-radius: 6px;
+  font-size: 12px;
+}
+
+nav a:hover,
+nav a.active {
+  background: var(--burgundy);
+}
+
+main {
+  max-width: 1250px;
+  margin: auto;
+  padding: 35px 25px;
+}
+
+h2 {
+  font-size: 36px;
+}
+
+h3 {
+  color: var(--pink);
+}
+
+.subtitle {
+  color: var(--gray);
+  margin-bottom: 30px;
+}
+
+.hero {
+  padding: 40px;
+  background: linear-gradient(120deg,#351622,#17131b);
+  border: 1px solid #663044;
+  border-radius: 13px;
+  margin-bottom: 25px;
+}
+
+.hero h2 {
+  font-size: 43px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  gap: 17px;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  padding: 23px;
+  border-radius: 11px;
+  margin-bottom: 16px;
+}
+
+.number {
+  font-size: 43px;
+  font-weight: 800;
+  color: var(--pink);
+}
+
+button,
+.action {
+  background: var(--burgundy);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 12px 17px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  background: var(--pink);
+}
+
+input,
+textarea,
+select {
+  width: 100%;
+  padding: 13px;
+  margin: 9px 0;
+  background: #25222a;
+  color: white;
+  border: 1px solid #51434e;
+  border-radius: 6px;
+}
+
+textarea {
+  min-height: 100px;
+}
+
+.school {
+  background: var(--card);
+  border: 1px solid var(--border);
+  padding: 22px;
+  border-radius: 11px;
+  margin-bottom: 15px;
+}
+
+.school a {
+  color: var(--pink);
+}
+
+.goal {
+  background: var(--card);
+  border-left: 4px solid var(--burgundy);
+  padding: 17px;
+  margin: 12px 0;
+}
+
+.progress {
+  height: 13px;
+  background: #39343d;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.progress-bar {
+  height: 100%;
+  background: var(--pink);
+  width: 0%;
+}
+
+.quote {
+  font-size: 21px;
+  font-weight: 800;
+  line-height: 1.5;
+}
+
+.small {
+  font-size: 13px;
+  color: var(--gray);
+}
+
+footer {
+  text-align: center;
+  padding: 35px;
+  color: var(--gray);
+}
+
+@media(max-width:600px) {
+  header h1 { font-size: 21px; }
+  .hero { padding: 23px; }
+  .hero h2 { font-size: 30px; }
+  h2 { font-size: 27px; }
+}
+
